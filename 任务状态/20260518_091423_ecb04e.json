@@ -1,0 +1,13 @@
+{
+  "status": "failed",
+  "project_name": "某某水库枢纽工程",
+  "progress": 10,
+  "status_text": "生成任务失败",
+  "completed": 0,
+  "total": 5,
+  "cancel_requested": false,
+  "created_at": "2026-05-18 09:14:23",
+  "task_id": "20260518_091423_ecb04e",
+  "updated_at": "2026-05-18 09:14:23",
+  "error": "[WinError 5] 拒绝访问。: 'C:\\\\Users\\\\jg\\\\Desktop\\\\地质评估报告\\\\任务状态\\\\20260518_091423_ecb04e.json.tmp' -> 'C:\\\\Users\\\\jg\\\\Desktop\\\\地质评估报告\\\\任务状态\\\\20260518_091423_ecb04e.json'"
+}

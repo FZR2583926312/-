@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "project_name": "某某水库枢纽工程",
+  "progress": 100,
+  "status_text": "✅ 报告生成完成",
+  "completed": 28,
+  "total": 28,
+  "cancel_requested": false,
+  "created_at": "2026-05-18 09:38:03",
+  "task_id": "20260518_093803_abe0cf",
+  "updated_at": "2026-05-18 10:26:25",
+  "record_id": "20260518_102625"
+}

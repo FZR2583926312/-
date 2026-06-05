@@ -1,0 +1,11 @@
+{
+  "status": "running",
+  "project_name": "某某水库枢纽工程",
+  "progress": 10,
+  "status_text": "正在生成章节内容（当前 4 线程）...",
+  "completed": 0,
+  "total": 5,
+  "created_at": "2026-05-15 16:42:58",
+  "task_id": "20260515_164258_a1607c",
+  "updated_at": "2026-05-15 16:42:58"
+}

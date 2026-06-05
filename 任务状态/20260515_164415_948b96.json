@@ -1,0 +1,13 @@
+{
+  "status": "failed",
+  "project_name": "某某水库枢纽工程",
+  "progress": 10,
+  "status_text": "已收到取消请求，正在等待当前批次结束...",
+  "completed": 0,
+  "total": 5,
+  "created_at": "2026-05-15 16:44:15",
+  "task_id": "20260515_164415_948b96",
+  "updated_at": "2026-05-15 16:48:14",
+  "cancel_requested": true,
+  "error": "程序曾非正常关闭，任务已中断。"
+}
